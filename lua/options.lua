@@ -336,3 +336,5 @@ vim.o.dictionary    = vim.fn.stdpath('config') ..
 vim.o.hlsearch           = true                              -- Keep search results highlighted.
 vim.o.incsearch          = true                              -- Show search results while typing.
 vim.g.disable_autoformat = true                              -- Enable autoformat if needed.
+
+vim.g.clipboard = "osc52"                                    -- Enable ssh clipboard

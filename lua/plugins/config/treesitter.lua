@@ -4,7 +4,7 @@ local setup_treesitter = function()
   local ts_config = require("nvim-treesitter.configs")
   ts_config.setup({
     cmd = { "TSUpdateSync", "TSUpdate", "TSInstall" },
-    ensure_installed = { "bash", "python", "c", "cmake", "cpp", "lua", "markdown", "vim", },
+    ensure_installed = {}, --{ "bash", "python", "c", "cmake", "cpp", "lua", "markdown", "vim", },
     auto_install = false,
     incremental_selection = {
       enable = true,

@@ -59,16 +59,16 @@ end
 
 M.setup = function()
 
-  setup_diagnostic_config()
-  require("plugins.config.lsp.clangd").setup()
-  require("plugins.config.lsp.pyright").setup()
-
-  setup_other_lsps()
-  vim.lsp.enable({ 'clangd' })
-  vim.lsp.enable({ 'lua_ls' })
-  vim.lsp.enable({ 'pyright', 'ruff', 'ty' })
-  vim.lsp.enable({ 'zls' })
-  vim.lsp.enable({ 'bashls' })
+--  setup_diagnostic_config()
+--  require("plugins.config.lsp.clangd").setup()
+--  require("plugins.config.lsp.pyright").setup()
+--
+--  setup_other_lsps()
+--  vim.lsp.enable({ 'clangd' })
+--  vim.lsp.enable({ 'lua_ls' })
+--  vim.lsp.enable({ 'pyright', 'ruff', 'ty' })
+--  vim.lsp.enable({ 'zls' })
+--  vim.lsp.enable({ 'bashls' })
   -- vim.lsp.enable({ 'cmake' })
 end
 
